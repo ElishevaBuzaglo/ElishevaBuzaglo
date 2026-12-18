@@ -19,6 +19,15 @@ Welcome to my GitHub profile! I'm a Full-Stack developer who loves building live
 <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" /> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" /> <img src="https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black" alt="Prettier" /> <img src="https://img.shields.io/badge/vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /> <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
+# <img src="https://api.iconify.design/lucide/folder-heart.svg?color=%23fe428e&height=26" height="26" alt="" align="top" /> Projects:
+
+### <img src="https://api.iconify.design/lucide/heart.svg?color=%23fe428e&height=20" height="20" alt="" align="top" /> Wedding Countdown
+A countdown app I built for my friends who are getting married. It counts down in real time from the engagement to the wedding day, lets the bride add a personal photo and a song, and when the big moment arrives the photo is displayed and the song plays.<br>
+<sub>Used and loved by many brides, based on their feedback.</sub>
+
+<a href="https://elishevabuzaglo.github.io/wedding-app/"><img src="https://img.shields.io/badge/Try_it_live-fe428e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try it live" /></a>
+<a href="https://github.com/ElishevaBuzaglo/wedding-app"><img src="https://img.shields.io/badge/Source-7c5cff?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+
 # <img src="https://api.iconify.design/lucide/chart-column.svg?color=%236a6cf6&height=26" height="26" alt="" align="top" /> GitHub Stats:
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ElishevaBuzaglo&show_icons=true&locale=en&layout=compact&bg_color=141321&title_color=fe428e&text_color=a9fef7&icon_color=22d3ee&border_color=7c5cff" alt="ElishevaBuzaglo top languages" />
